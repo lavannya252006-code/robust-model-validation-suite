@@ -224,6 +224,27 @@ elif page == "Performance Analysis":
             f"{best['Model']} achieved the highest test accuracy "
             f"of {best['Accuracy']:.2f}%."
         )
+if page == "Performance Analysis" and "results" in st.session_state:
+    st.subheader("Project Findings and Conclusion")
+
+    st.write("""
+    This experiment compared three neural network models:
+    Baseline, Dropout and L2 Regularization.
+
+    The Baseline model achieved the highest test accuracy
+    in this experiment. Dropout and L2 were also evaluated
+    to understand how regularization affects model performance.
+
+    The learning curves help us observe training and
+    validation loss and identify possible overfitting.
+
+    Regularization can help reduce overfitting and improve
+    a model's ability to generalize to unseen data.
+
+    **Conclusion:** Regularization is an important technique
+    in deep learning. Its effectiveness depends on the dataset
+    and model configuration.
+    """)
 
 st.sidebar.markdown("---")
 st.sidebar.caption("Deep Learning Project | Viva College")
